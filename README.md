@@ -1,6 +1,6 @@
 # Telegram Bot Update Handler Demo
 
-A simple demo to reproduce a bug present in `telegrambots-longpolling`'s `LongPollingSingleThreadUpdateConsumer` class.
+A simple demo to reproduce a bug in the `LongPollingSingleThreadUpdateConsumer` class from the `telegrambots-longpolling` library.
 
 ## Requirements
 
