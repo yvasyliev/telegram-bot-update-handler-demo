@@ -1,0 +1,23 @@
+plugins {
+    id 'application'
+}
+
+group = 'io.github.yvasyliev.telegram.bot'
+version = '1.0.0'
+
+application {
+    mainClass = 'io.github.yvasyliev.telegram.bot.Main'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'ch.qos.logback:logback-classic:1.5.24'
+    implementation 'org.telegram:telegrambots-longpolling:9.2.1'
+
+    compileOnly 'org.projectlombok:lombok:1.18.42'
+
+    annotationProcessor 'org.projectlombok:lombok:1.18.42'
+}
